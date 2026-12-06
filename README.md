@@ -3,4 +3,5 @@ Burada yeni öğrendiğim konuları ve kısa notları paylaşıyorum.
 ## Notlar 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 06.12.2026 | Diziler | [dizi-notu.md](dizi-notu.md) | 
 | 02.12.2026 | Matrisler ve Bilgisayar Mühendisliğine Faydaları |  [ Matris Notu ](matris-notu.md) |
